@@ -1,0 +1,14 @@
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/bin/Debug/net8.0/MultitonPatternDesing
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/bin/Debug/net8.0/MultitonPatternDesing.deps.json
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/bin/Debug/net8.0/MultitonPatternDesing.runtimeconfig.json
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/bin/Debug/net8.0/MultitonPatternDesing.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/bin/Debug/net8.0/MultitonPatternDesing.pdb
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/obj/Debug/net8.0/MultitonPatternDesing.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/obj/Debug/net8.0/MultitonPatternDesing.AssemblyInfoInputs.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/obj/Debug/net8.0/MultitonPatternDesing.AssemblyInfo.cs
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/obj/Debug/net8.0/MultitonPatternDesing.csproj.CoreCompileInputs.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/obj/Debug/net8.0/MultitonPatternDesing.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/obj/Debug/net8.0/refint/MultitonPatternDesing.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/obj/Debug/net8.0/MultitonPatternDesing.pdb
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/obj/Debug/net8.0/MultitonPatternDesing.genruntimeconfig.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/MultitonPatternDesing/obj/Debug/net8.0/ref/MultitonPatternDesing.dll

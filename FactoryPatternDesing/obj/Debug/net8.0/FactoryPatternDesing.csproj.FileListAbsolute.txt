@@ -1,0 +1,14 @@
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/bin/Debug/net8.0/FactoryPatternDesing
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/bin/Debug/net8.0/FactoryPatternDesing.deps.json
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/bin/Debug/net8.0/FactoryPatternDesing.runtimeconfig.json
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/bin/Debug/net8.0/FactoryPatternDesing.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/bin/Debug/net8.0/FactoryPatternDesing.pdb
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/obj/Debug/net8.0/FactoryPatternDesing.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/obj/Debug/net8.0/FactoryPatternDesing.AssemblyInfoInputs.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/obj/Debug/net8.0/FactoryPatternDesing.AssemblyInfo.cs
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/obj/Debug/net8.0/FactoryPatternDesing.csproj.CoreCompileInputs.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/obj/Debug/net8.0/FactoryPatternDesing.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/obj/Debug/net8.0/refint/FactoryPatternDesing.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/obj/Debug/net8.0/FactoryPatternDesing.pdb
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/obj/Debug/net8.0/FactoryPatternDesing.genruntimeconfig.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/FactoryPatternDesing/obj/Debug/net8.0/ref/FactoryPatternDesing.dll

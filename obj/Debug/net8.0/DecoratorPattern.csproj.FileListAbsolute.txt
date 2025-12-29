@@ -1,0 +1,14 @@
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/bin/Debug/net8.0/DecoratorPattern
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/bin/Debug/net8.0/DecoratorPattern.deps.json
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/bin/Debug/net8.0/DecoratorPattern.runtimeconfig.json
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/bin/Debug/net8.0/DecoratorPattern.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/bin/Debug/net8.0/DecoratorPattern.pdb
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/obj/Debug/net8.0/DecoratorPattern.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/obj/Debug/net8.0/DecoratorPattern.AssemblyInfoInputs.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/obj/Debug/net8.0/DecoratorPattern.AssemblyInfo.cs
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/obj/Debug/net8.0/DecoratorPattern.csproj.CoreCompileInputs.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/obj/Debug/net8.0/DecoratorPattern.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/obj/Debug/net8.0/refint/DecoratorPattern.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/obj/Debug/net8.0/DecoratorPattern.pdb
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/obj/Debug/net8.0/DecoratorPattern.genruntimeconfig.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/obj/Debug/net8.0/ref/DecoratorPattern.dll

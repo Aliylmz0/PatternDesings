@@ -1,0 +1,14 @@
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/bin/Debug/net8.0/StrategyPatternDesing
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/bin/Debug/net8.0/StrategyPatternDesing.deps.json
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/bin/Debug/net8.0/StrategyPatternDesing.runtimeconfig.json
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/bin/Debug/net8.0/StrategyPatternDesing.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/bin/Debug/net8.0/StrategyPatternDesing.pdb
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/obj/Debug/net8.0/StrategyPatternDesing.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/obj/Debug/net8.0/StrategyPatternDesing.AssemblyInfoInputs.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/obj/Debug/net8.0/StrategyPatternDesing.AssemblyInfo.cs
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/obj/Debug/net8.0/StrategyPatternDesing.csproj.CoreCompileInputs.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/obj/Debug/net8.0/StrategyPatternDesing.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/obj/Debug/net8.0/refint/StrategyPatternDesing.dll
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/obj/Debug/net8.0/StrategyPatternDesing.pdb
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/obj/Debug/net8.0/StrategyPatternDesing.genruntimeconfig.cache
+/Users/aliyilmaz/Desktop/Works/MyProjects/DecoratorPattern/StrategyPatternDesing/obj/Debug/net8.0/ref/StrategyPatternDesing.dll
